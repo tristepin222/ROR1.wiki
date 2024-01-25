@@ -1,0 +1,3 @@
+- Ruby on rails
+- SQlite3
+- Tailwindcss
